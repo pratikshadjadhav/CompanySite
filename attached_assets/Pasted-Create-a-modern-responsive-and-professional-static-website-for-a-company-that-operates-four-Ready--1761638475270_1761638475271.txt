@@ -1,0 +1,88 @@
+Create a modern, responsive, and professional static website for a company that operates four Ready-Mix Concrete (RMC) plants.
+
+🏗️ Company Info:
+
+Business Name: [Your Company Name]
+
+Industry: Construction / Ready-Made Concrete Supply
+
+Description: We supply high-quality ready-mix concrete from our four plants strategically located across the region. We focus on timely delivery, strength testing, and quality assurance.
+
+🧩 Features & Sections:
+
+Home Page
+
+Hero section with company slogan (e.g., “Building Strong Foundations for the Future”).
+
+Button: “Chat with Us on WhatsApp” → opens WhatsApp link (e.g., https://wa.me/91XXXXXXXXXX)
+
+Background image or short video of concrete mixing and pouring.
+
+About Us
+
+Overview of company mission, values, and years of experience.
+
+Cards showing each of the 4 RMC plant locations with Google Map embeds.
+
+Our Plants
+
+Gallery or grid layout of the four plants.
+
+Each plant card: Name, location, capacity (e.g., “60 cubic meters/hour”), and key highlights.
+
+Products & Services
+
+Types of concrete mixes offered (M10, M20, M25, M30, etc.).
+
+Delivery and quality assurance process.
+
+Contact Us
+
+Simple static contact form with fields: Name, Phone, Email, Message.
+
+Form should send data via Formspree or Netlify Forms (no backend required).
+
+Also show WhatsApp, phone, and email icons with clickable links.
+
+WhatsApp Auto Reply Integration
+
+Use a WhatsApp “Click to Chat” button with prefilled text like:
+“Hi! I’d like to know more about your RMC plants and concrete supply.”
+
+(Optional: integrate with a free tool like Twilio WhatsApp Sandbox or Chat-API for automated replies simulation if needed for demo.)
+
+Footer
+
+Quick links, social media icons, and copyright notice.
+
+💻 Tech Stack:
+
+Frontend: HTML5, CSS3, JavaScript, Tailwind CSS (for styling)
+
+Hosting: GitHub Pages or Netlify (free static hosting)
+
+Form Handling: Formspree or Netlify Forms
+
+WhatsApp Integration: WhatsApp “Click to Chat” link (no backend)
+
+Icons & Graphics: Lucide or Font Awesome
+
+🎨 Style:
+
+Clean, industrial aesthetic — colors like gray, yellow, and white.
+
+Bold headings, modern sans-serif fonts.
+
+Include photos of concrete trucks, batching plants, and construction work.
+
+Use animations for smooth scrolling and section fade-ins.
+
+🧠 Notes:
+
+Fully responsive (mobile, tablet, desktop).
+
+Fast-loading static site (no backend).
+
+Optional: Add a lightweight Google Maps embed on the Contact and Plants pages.
+
+Include SEO-friendly meta tags and alt text for all images.
